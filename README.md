@@ -1,2 +1,1 @@
-Me lo esta haciendo el 
-claude
+lo quieres o no? tengo un archivo .zip
